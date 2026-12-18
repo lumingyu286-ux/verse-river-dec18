@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>江山入诗 · 唐诗遮字与背诵练习 | 成人百科导航</title>
+<meta name="description" content="在水墨长卷里读唐诗，遮字自测，逐句揭晓原文。含成人百科入口，仅限成年人。">
+<style>
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+a,button,input,select{font:inherit;color:inherit}a{text-decoration:none}button,select{cursor:pointer}button{border:0;background:none;padding:0;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.wrap{width:min(90%,1160px);margin:auto}
+nav,.brand,.adult,footer,.resources a{display:flex;align-items:center}
+nav{min-height:76px;gap:32px;font-size:15px}nav svg{width:34px}.brand{margin-right:auto;font-weight:bold;font-size:23px;gap:10px}.adult{padding:8px 17px;gap:10px;font-weight:700}
+.adult:after,.resources a:after{content:"↗";font-family:Arial;font-size:18px;line-height:1}
+.jump:hover,footer a:hover{text-decoration:underline;text-underline-offset:6px}
+.resources{padding:48px 0}.resources h2{font-size:22px;margin-bottom:18px}.links{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.resources a{gap:8px;justify-content:space-between}.resources small{display:block;font-size:14px;font-weight:400;opacity:.84}.resources a:hover b{text-decoration:underline}
+footer{font-size:13px;justify-content:space-between;padding:22px 0;gap:15px}footer a{white-space:nowrap}
+@media(max-width:760px){nav{min-height:62px;gap:10px}.brand{font-size:19px;gap:6px}nav svg{width:27px}.adult{font-size:14px;padding:7px 11px;gap:5px}.jump{display:none}.links{grid-template-columns:1fr;gap:10px}.resources{padding:30px 0}.resources h2{margin-bottom:12px}}
+
+body{--focus:#a43a29;--ink:#172f2e;--jade:#28605d;--paper:#f6f4ea;--seal:#a43a29;--song:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;color:var(--ink);background:var(--paper)}
+header{border-bottom:1px solid #293e392e}.brand{font-family:var(--song);letter-spacing:.12em}.brand svg{color:var(--seal)}.adult{color:var(--seal);border:1px solid;border-radius:3px}.adult:hover{background:var(--seal);color:white}
+.scroll{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;padding:42px 0 60px;overflow:hidden}
+.scroll img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:-2}
+.scroll:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 86%,var(--paper));z-index:-1}
+#book{position:relative;display:inline-block;border-bottom:1px solid #90785b88;padding:7px 30px 7px 9px;font-size:15px}#book:focus-within{outline:2px solid var(--focus)}
+select{position:absolute;inset:0;opacity:0;width:100%;height:100%}#book:after{content:"";position:absolute;top:15px;right:8px;width:7px;height:7px;transform:rotate(45deg);border:solid var(--seal);border-width:0 1.5px 1.5px 0;pointer-events:none}
+article{text-align:center;font-family:var(--song);padding:20px 0 26px}
+h1{font-size:clamp(34px,3.4vw,54px);letter-spacing:.13em;padding-left:.13em}
+#author{font-size:18px;color:#84503e;margin:4px 0 24px;letter-spacing:.17em}
+#poem{font-size:clamp(26px,2.36vw,40px);font-weight:bold}
+.verse{display:flex;justify-content:center;align-items:center;margin:.32em 0;position:relative}
+.verse button{width:1.29em;height:1.5em;line-height:1.4em;margin:0 .065em;border-radius:3px;border:1px solid transparent}
+.verse button:hover{background:#28605d1a}.verse .blank{border:1px solid #a43a2985;background:#a43a290b;color:var(--seal)}
+.verse .blank:after{content:'·';opacity:.65}.verse span{position:absolute;left:100%;font-weight:400}
+.step{display:flex;gap:24px;align-items:center;color:var(--jade)}.step button{width:46px;height:46px;border:1px solid #28605d7d;border-radius:50%;font-size:24px;background:#f6f4ead9}.step span{font:18px Georgia,serif;letter-spacing:.12em}
+#play{text-align:center;position:relative;margin:-15px auto 0}.tools{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.tools button{padding:10px 26px;border:1px solid var(--jade);border-radius:4px;color:var(--jade);background:var(--paper);font-weight:bold}
+.tools #mask,.tools button:hover,.step button:hover{background:var(--jade);color:#fff}.tools #mask:hover{background:var(--ink)}.tools button:disabled{background:transparent;color:#657772;border-color:#a9b5ad;cursor:default}
+#hint{margin:16px auto 0;font-size:15px;color:#536960}
+.resources{margin-top:42px;border-top:1px solid #b7c6bd;display:flex;align-items:center;gap:7%;padding:36px 0}.resources h2{font:700 24px var(--song);margin:0;color:var(--seal);letter-spacing:.1em}.links{flex:1}.resources a{padding:0 20px;border-left:1px solid #b7c6bd}.resources b{font:700 20px/1.8 var(--song)}.resources small{color:var(--jade)}footer{border-top:1px solid #b7c6bd;color:#526963}
+@media(max-width:920px){.scroll{padding-top:28px}.scroll img{object-fit:cover}.resources{gap:3%}.resources a{padding:0 12px}}
+@media(max-width:760px){.resources{display:block;padding:24px 0;margin-top:26px}.links{margin-top:22px}.links a{padding:0;border:0}.links small{display:inline;margin-left:12px}.scroll{padding:16px 0 56px;background:#fbf1e4}.scroll img{height:auto;top:auto;bottom:0;width:100%;left:0}.scroll:before{background:linear-gradient(#fbf1e4 calc(100% - 46vw),transparent calc(100% - 37vw),transparent 90%,var(--paper))}article{padding:16px 0 calc(32vw - 14px)}#author{margin-bottom:16px;font-size:16px}#poem{font-size:clamp(22px,7vw,29px)}.verse{margin:.23em 0}.step{background:#f6f4eada;border-radius:28px;gap:17px}.step button{width:42px;height:42px}.tools{gap:8px}.tools button{padding:10px 0;font-size:15px;width:46%;max-width:175px}#hint{font-size:14px}.brand{letter-spacing:.05em}}
+
+</style></head>
+<body id="top">
+<header><nav class="wrap" aria-label="站点导航">
+<a class="brand" href="#top"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="32" height="32" rx="4"/><path d="M7 24 15 9l9 16m-4-8 4-5 6 12M8 28h20"/></svg>江山入诗</a>
+<a class="jump" href="#play">背诵练习</a><a class="jump" href="#more">查诗查字</a>
+<a class="adult" href="https://chengrenbaike.com/" target="_blank" rel="noopener noreferrer">成人百科 18+</a>
+</nav></header>
+<main>
+
+<section class="scroll" aria-label="唐诗选读">
+<img src="hero.jpg" alt="远山间一轮红日，松下楼阁与江上孤舟隔水相望">
+<div id="book">唐诗选篇<select id="choice" aria-label="选择唐诗"></select></div>
+<article><h1 id="title"></h1><p id="author"></p><div id="poem"></div></article>
+<div class="step"><button id="prev" aria-label="上一首">←</button><span id="position"></span><button id="next" aria-label="下一首">→</button></div>
+</section>
+<section id="play" class="wrap" aria-label="背诵练习">
+<div class="tools"><button id="mask">随机遮字</button><button id="cover">遮住全诗</button><button id="line">提示一句</button><button id="reveal">查看原文</button></div>
+<p role="status" id="hint"></p>
+</section>
+<section id="more" class="wrap resources"><h2>查诗查字</h2>
+<div class="links"><a href="https://www.gushiwen.cn/" target="_blank" rel="noopener noreferrer"><span><b>古诗文网</b><small>诗文与译注</small></span></a>
+<a href="https://www.zdic.net/" target="_blank" rel="noopener noreferrer"><span><b>汉典</b><small>查字音与释义</small></span></a>
+<a href="https://zh.wikisource.org/wiki/全唐詩" target="_blank" rel="noopener noreferrer"><span><b>维基文库</b><small>全唐诗卷目</small></span></a></div></section>
+</main>
+<footer class="wrap"><span>江山入诗　·　唐人绝句选</span><a href="#top">回到顶部 ↑</a></footer>
+<script>
+const $ = id => document.getElementById(id);
+
+const anthology=[
+ ['登鹳雀楼','王之涣','白日依山尽','黄河入海流','欲穷千里目','更上一层楼'],
+ ['江雪','柳宗元','千山鸟飞绝','万径人踪灭','孤舟蓑笠翁','独钓寒江雪'],
+ ['鹿柴','王维','空山不见人','但闻人语响','返景入深林','复照青苔上'],
+ ['宿建德江','孟浩然','移舟泊烟渚','日暮客愁新','野旷天低树','江清月近人'],
+ ['独坐敬亭山','李白','众鸟高飞尽','孤云独去闲','相看两不厌','只有敬亭山'],
+ ['绝句','杜甫','迟日江山丽','春风花草香','泥融飞燕子','沙暖睡鸳鸯'],
+ ['鸟鸣涧','王维','人闲桂花落','夜静春山空','月出惊山鸟','时鸣春涧中'],
+ ['寻隐者不遇','贾岛','松下问童子','言师采药去','只在此山中','云深不知处']
+];
+let index=0, rows=[];
+const choice=$('choice');
+anthology.forEach(([title,author],i)=>choice.add(new Option(title+' · '+author,i)));
+function update(){
+  const left=rows.flat().filter(b=>b.classList.contains('blank')).length;
+  $('line').disabled=$('reveal').disabled=!left;
+  $('hint').textContent=left?'还藏着 '+left+' 个字，点空格揭字，也可逐句核对。':'轻点诗中任一字即可遮住，再点一次揭晓。';
+}
+function hide(b,masked){
+  b.classList.toggle('blank',masked);
+  b.textContent=masked?'':b.dataset.char;
+  b.setAttribute('aria-label',b.dataset.pos+(masked?'，揭字':'，遮住'+b.dataset.char));
+}
+function loadPoem(i){
+  index=(i+anthology.length)%anthology.length;
+  choice.selectedIndex=index;
+  const [title,author,...lines]=anthology[index];
+  $('title').textContent=title;
+  $('author').textContent='唐 · '+author;
+  $('position').textContent=String(index+1).padStart(2,'0')+' / '+String(anthology.length).padStart(2,'0');
+  $('poem').replaceChildren();
+  rows=lines.map((line,r)=>{
+    const row=document.createElement('div');
+    row.className='verse';
+    $('poem').append(row);
+    const cells=[...line].map((char,j)=>{
+      const b=document.createElement('button');
+      b.dataset.char=char;b.dataset.pos='第'+(r+1)+'句第'+(j+1)+'字';
+      hide(b,false);
+      b.onclick=()=>{hide(b,!b.classList.contains('blank'));update()};
+      row.append(b);return b;
+    });
+    const punctuation=document.createElement('span');
+    punctuation.textContent=r%2?'。':'，';
+    row.append(punctuation);
+    return cells;
+  });
+  update();
+}
+choice.onchange=()=>loadPoem(choice.selectedIndex);
+$('prev').onclick=()=>loadPoem(index-1);
+$('next').onclick=()=>loadPoem(index+1);
+$('mask').onclick=()=>{
+  rows.forEach(row=>{
+    const selected=new Set();
+    while(selected.size<2)selected.add(Math.floor(Math.random()*row.length));
+    row.forEach((b,i)=>hide(b,selected.has(i)));
+  });
+  update();
+};
+$('line').onclick=()=>{
+  const row=rows.find(r=>r.some(b=>b.classList.contains('blank')));
+  row?.forEach(b=>hide(b,false));update();
+};
+$('cover').onclick=()=>{rows.flat().forEach(b=>hide(b,true));update()};
+$('reveal').onclick=()=>{rows.flat().forEach(b=>hide(b,false));update()};
+loadPoem(0);
+</script>
+</body></html>
